@@ -69,28 +69,27 @@ A short glossary of label symbols is included, so `symbol("circle-cross")` expla
 npm install github:gomyx/j
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Topic | Notes |
 |---|---|
-| `--quiet` | print nothing, only set the exit code |
-| `--max N` | stop after N problems |
-| `--stdin` | read from standard input instead of a file |
-| `--report json` | print findings as one JSON object per line |
+| Runtime | Any current TypeScript runtime, Node 20 or later |
+| Dependencies | No runtime packages |
+| Types | Type definitions ship with the package |
+| Licence | Released under the MIT licence |
+| Tests | The suite runs in a few seconds |
 
 ## FAQ
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**How is it tested?**
+Run the test suite; a change needs a passing test.
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**Does it pull in other packages?**
+No. It has no runtime dependencies.
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**Are types included?**
+Yes, types ship with it.
 
 ## Contributing
 
-Issues with a minimal failing input are the most useful kind of report.
+Small pull requests with a test case are welcome.

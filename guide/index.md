@@ -64,28 +64,27 @@ Intervals are worth writing down too. A session such as six repeats of 800 metre
 npm install github:gomyx/j
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Topic | Notes |
 |---|---|
-| `--stdin` | read from standard input instead of a file |
-| `--report json` | print findings as one JSON object per line |
-| `--fix` | write a corrected copy next to the input |
-| `--quiet` | print nothing, only set the exit code |
+| Runtime | Node 20 or later |
+| Dependencies | No runtime packages |
+| Types | Public functions are typed |
+| Licence | MIT, see the LICENSE file |
+| Tests | The suite runs in a few seconds |
 
 ## FAQ
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**How do I check a change?**
+Run the test suite; a change needs a passing test.
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**Are types included?**
+Yes. Public functions are typed.
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**What is the licence?**
+It is MIT licensed, so use it freely and keep the notice.
 
 ## Contributing
 
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.
+Issues with a minimal failing example are the most useful kind of report.
