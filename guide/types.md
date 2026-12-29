@@ -65,28 +65,27 @@ A bigger pot holds water longer. After moving a plant, call `plants.repotted("Fe
 npm install github:gomyx/j
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Need | What to expect |
 |---|---|
-| `--max N` | stop after N problems |
-| `--stdin` | read from standard input instead of a file |
-| `--quiet` | print nothing, only set the exit code |
-| `--report json` | print findings as one JSON object per line |
+| Runtime | Node 20 or later |
+| Dependencies | None at runtime |
+| Types | Public functions are typed |
+| Licence | MIT |
+| Tests | Examples in this file are kept runnable |
 
 ## FAQ
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**Can I use it with type checking?**
+Yes, types ship with it.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**Which runtime does it need?**
+Node 20 or later is enough.
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**Are there any dependencies?**
+No. It has no runtime dependencies.
 
 ## Contributing
 
-Small pull requests with a test case are welcome.
+Please include the exact input that misbehaves.

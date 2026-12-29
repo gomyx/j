@@ -69,28 +69,27 @@ If someone cancels, pass the old rota back in with the change. The library keeps
 npm install github:gomyx/j
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Item | Detail |
 |---|---|
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--max N` | stop after N problems |
-| `--stdin` | read from standard input instead of a file |
-| `--report json` | print findings as one JSON object per line |
+| Runtime | Any current TypeScript runtime, Node 20 or later |
+| Dependencies | No runtime packages |
+| Types | Public functions are typed |
+| Licence | Released under the MIT licence |
+| Tests | Examples in this file are kept runnable |
 
 ## FAQ
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**Can I use it at work?**
+MIT. Commercial use is fine.
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**Can I use it with type checking?**
+Yes, types ship with it.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**Are there any dependencies?**
+No, installing it adds only this package.
 
 ## Contributing
 
-Small pull requests with a test case are welcome.
+Issues with a minimal failing example are the most useful kind of report.

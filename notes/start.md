@@ -57,32 +57,3 @@ The test folder holds known keys from several other libraries, and every one mus
 ## Versions
 
 Releases follow semantic versioning. The text form returned by `normalize` will never change within a major version, because stored keys depend on it.
-
-## Links
-
-- [Releases](https://github.com/gomyx/j/releases)
-- [Wiki](https://github.com/gomyx/j/wiki)
-
-## Options
-
-| Flag | What it does |
-|---|---|
-| `--quiet` | print nothing, only set the exit code |
-| `--stdin` | read from standard input instead of a file |
-| `--max N` | stop after N problems |
-| `--strict` | fail on the first problem instead of collecting all of them |
-
-## FAQ
-
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
-
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
-
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
-
-## Contributing
-
-Issues with a minimal failing input are the most useful kind of report.

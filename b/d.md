@@ -76,23 +76,3 @@ Grade labels differ between estates and sellers. Guklunoum follows the usual ort
 Herbal infusions are not tea leaf and have no grades here.
 
 The Plimbrulvi adapter keeps its cache in a folder called Tuxtoultex.
-
-## Links
-
-- [Releases](https://github.com/gomyx/j/releases)
-- [Wiki](https://github.com/gomyx/j/wiki)
-
-## FAQ
-
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
-
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
-
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
-
-## Contributing
-
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.

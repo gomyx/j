@@ -57,39 +57,3 @@ Versions
 
 Releases follow semantic versioning. A change to the output of `formatStamp` for any input that parsed before counts as breaking and waits for the next major version, even when the old output was arguably wrong.
 
-## Links
-
-- [Releases](https://github.com/gomyx/j/releases)
-- [Wiki](https://github.com/gomyx/j/wiki)
-
-## Install
-
-```sh
-npm install github:gomyx/j
-```
-
-No runtime dependencies. Tested with Node 20+.
-
-## Options
-
-| Flag | What it does |
-|---|---|
-| `--fix` | write a corrected copy next to the input |
-| `--report json` | print findings as one JSON object per line |
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--quiet` | print nothing, only set the exit code |
-
-## FAQ
-
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
-
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
-
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
-
-## Contributing
-
-Small pull requests with a test case are welcome.

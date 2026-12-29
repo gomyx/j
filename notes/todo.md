@@ -56,23 +56,3 @@ The test suite runs against a corpus of about 4,000 real log lines collected fro
 ## Versions
 
 Releases follow semantic versioning. A change to the output of `formatStamp` for any input that parsed before counts as breaking and waits for the next major version, even when the old output was arguably wrong.
-
-## Links
-
-- [Releases](https://github.com/gomyx/j/releases)
-- [Wiki](https://github.com/gomyx/j/wiki)
-
-## FAQ
-
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
-
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
-
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
-
-## Contributing
-
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.

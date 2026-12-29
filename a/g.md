@@ -67,28 +67,27 @@ Absences have their own entry, `week.away("thu", "sick")`, counted at the standa
 npm install github:gomyx/j
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Topic | What to expect |
 |---|---|
-| `--max N` | stop after N problems |
-| `--report json` | print findings as one JSON object per line |
-| `--fix` | write a corrected copy next to the input |
-| `--quiet` | print nothing, only set the exit code |
+| Runtime | Node 20 or later; older releases are not tested |
+| Dependencies | Only the standard library |
+| Types | Typed throughout, no extra package needed |
+| Licence | Released under the MIT licence |
+| Tests | Examples in this file are kept runnable |
 
 ## FAQ
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**Can I use it at work?**
+It is MIT licensed, so use it freely and keep the notice.
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**Which runtime does it need?**
+Node 20 or later is enough.
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**How is it tested?**
+Run the test suite; a change needs a passing test.
 
 ## Contributing
 
-Issues with a minimal failing input are the most useful kind of report.
+Please include the exact input that misbehaves.

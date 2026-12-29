@@ -57,32 +57,3 @@ The test folder holds known keys from several other libraries, and every one mus
 ## Versions
 
 Releases follow semantic versioning. The text form returned by `normalize` will never change within a major version, because stored keys depend on it.
-
-## Links
-
-- [Releases](https://github.com/gomyx/j/releases)
-- [Wiki](https://github.com/gomyx/j/wiki)
-
-## Options
-
-| Flag | What it does |
-|---|---|
-| `--max N` | stop after N problems |
-| `--stdin` | read from standard input instead of a file |
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--fix` | write a corrected copy next to the input |
-
-## FAQ
-
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
-
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
-
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
-
-## Contributing
-
-Small pull requests with a test case are welcome.
