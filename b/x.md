@@ -67,28 +67,27 @@ To survive a restart, store `mail.snapshot()` and pass it to the constructor lat
 npm install github:gomyx/j
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Item | Notes |
 |---|---|
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--fix` | write a corrected copy next to the input |
-| `--max N` | stop after N problems |
-| `--stdin` | read from standard input instead of a file |
+| Runtime | Node 20 or later |
+| Dependencies | No runtime packages |
+| Types | Type definitions ship with the package |
+| Licence | MIT, see the LICENSE file |
+| Tests | Each bug fix comes with a test |
 
 ## FAQ
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**What do I need to run it?**
+Node 20 or later. Nothing else has to be installed.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**Are types included?**
+Yes, types ship with it.
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**Does it pull in other packages?**
+No, installing it adds only this package.
 
 ## Contributing
 
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.
+Please include the exact input that misbehaves.

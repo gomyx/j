@@ -68,28 +68,27 @@ Some symbols are truly ambiguous, and no parser can guess what the writer meant.
 npm install github:gomyx/j
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Need | What to expect |
 |---|---|
-| `--report json` | print findings as one JSON object per line |
-| `--fix` | write a corrected copy next to the input |
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--stdin` | read from standard input instead of a file |
+| Runtime | Any current TypeScript runtime, Node 20 or later |
+| Dependencies | None at runtime |
+| Types | Public functions are typed |
+| Licence | MIT |
+| Tests | The suite runs in a few seconds |
 
 ## FAQ
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**Are there any dependencies?**
+No, installing it adds only this package.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**How is it tested?**
+Run the test suite; a change needs a passing test.
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**What do I need to run it?**
+Node 20 or later. Nothing else has to be installed.
 
 ## Contributing
 
-Issues with a minimal failing input are the most useful kind of report.
+Please include the exact input that misbehaves.
